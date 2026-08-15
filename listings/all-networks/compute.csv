@@ -1,0 +1,4 @@
+slug,provider,offer,actionButtons,tag,description,price,planType,planName,starred,resourceTypes,provisioningMode,workloadTypes,hardware,interfaces,pricingUnit,minimumCommitment
+aethir,,!offer:aethir,,,,,,,,,,,,,,,
+akash-network,,!offer:akash-network,,,,,,,,,,,,,,,
+io-net,,!offer:io-net,,,,,,,,,,,,,,,
